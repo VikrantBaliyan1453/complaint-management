@@ -14,7 +14,11 @@ const app = express();
 
 // Middlewares
 app.use(cors({
-  origin: ['http://localhost:3000', 'http://localhost:5173', process.env.FRONTEND_URL].filter(Boolean),
+  origin: [
+    'http://localhost:3000',
+    'http://localhost:5173',
+    'https://complaint-management-frontend-9uxi.onrender.com'
+  ],
   credentials: true
 }));
 app.use(express.json());
