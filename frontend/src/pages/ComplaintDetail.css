@@ -1,0 +1,25 @@
+.detail-page { min-height: calc(100vh - 64px); background: #f8fafc; padding-bottom: 40px; }
+.back-btn { margin-bottom: 12px; }
+.detail-layout { display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px; padding-bottom: 40px; }
+.detail-card { }
+.detail-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; }
+.detail-header h2 { font-size: 20px; font-weight: 700; margin-top: 8px; }
+.complaint-category { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--primary); background: #eef2ff; padding: 3px 10px; border-radius: 20px; }
+.detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.detail-item { display: flex; flex-direction: column; gap: 4px; padding: 12px; background: #f8fafc; border-radius: 8px; }
+.detail-label { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--gray); }
+.detail-desc { display: flex; flex-direction: column; gap: 8px; }
+.detail-desc p { color: var(--gray); line-height: 1.7; }
+.status-update-row { display: flex; gap: 12px; align-items: center; margin-top: 12px; }
+.mt-20 { margin-top: 20px; }
+.ai-detail-card { position: sticky; top: 80px; align-self: start; }
+.ai-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.ai-header h3 { font-size: 18px; font-weight: 700; }
+.ai-results { display: flex; flex-direction: column; gap: 14px; }
+.ai-result-item { display: flex; justify-content: space-between; align-items: center; padding: 12px; background: #f8fafc; border-radius: 8px; }
+.ai-result-item.column { flex-direction: column; align-items: flex-start; gap: 8px; }
+.ai-result-label { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--gray); }
+.ai-result-value { font-weight: 600; font-size: 14px; }
+.auto-response { background: #eef2ff; padding: 12px; border-radius: 8px; border-left: 3px solid var(--primary); font-size: 13px; line-height: 1.7; }
+.ai-empty { text-align: center; padding: 40px 20px; color: var(--gray); }
+@media (max-width: 900px) { .detail-layout { grid-template-columns: 1fr; } .ai-detail-card { position: static; } }
